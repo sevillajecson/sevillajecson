@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fritanga Guadalupe | Sabor Tradicional</title>
+
+    <link rel="stylesheet" href="styles .css">
+</head>
+<body>
+
+    <header>
+        <h1>Fritanga Guadalupe</h1>
+        <p>El verdadero sabor de nuestra tierra directo a tu mesa.</p>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Nuestro Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+            <p>En Fritanga Guadalupe nos especializamos en ofrecerte los mejores platillos tradicionales con ingredientes frescos y el sazón único que nos distingue. ¡Ven y disfruta con tu familia!</p>
+        </section>
+        <section id="menu">
+            <h2>Nuestro Menú Tradicional</h2>
+            
+            <div>
+                <h3>Platillos</h3>
+                <ul>
+                    <li>Carne asada (res o cerdo) con gallopinto y tajadas.</li>
+                    <li>Pollo asado acompañado de ensalada de repollo.</li>
+                    <li> vigorón especial.</li>
+                </ul>
+            </div>
+
+            <div>
+    <h3>Galería de Bebidas</h3>
+    <div class="galeria-bebidas">
+
+        <div class="bebida-item">
+            <img src="cacao con leche .jpg" alt="cacao con leche">
+            <p>Cacao con Leche</p>
+        </div>
+
+        <div class="bebida-item">
+            <img src="refresco naturales .jpg" alt="refresco naturales">
+            <p>Refrescos Naturales</p>
+        </div>
+
+    </div>
+</div>
+
+            <h3>Galería de Antojos</h3>
+            <div class="galeria">
+                <div class="platillo">
+                    <img src="Carneasada.JPG" alt="Carne Asada">
+                    <p>Carne Asada</p>
+                </div>
+
+                
+                <div class="platillo">
+                    <img src="Enchiladas.JPG" alt="Enchiladas">
+                    <p>Enchiladas</p>
+                </div>
+
+                
+                <div class="platillo">
+                    <img src="Pollo.JPG" alt="Pollo Asado">
+                    <p>Pollo Asado</p>
+                </div>
+
+                
+                <div class="platillo">
+                    <img src="tacos.jpg" alt="Tacos">
+                    <p>Tacos</p>
+                </div>
+
+                
+                <div class="platillo">
+                    <img src="Vigoron.jpg" alt="Vigorón">
+                    <p>Vigorón</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    
+    <section id="contacto">
+        <h2>Haz tu Pedido Directo a WhatsApp</h2>
+        
+        <div class="contenedor-formulario">
+            <form id="formulario-pedido">
+                <label for="cliente-nombre">Su Nombre:</label>
+                <input type="text" id="cliente-nombre" placeholder="Ej. Juan Pérez" required>
+
+                <label for="cliente-pedido">¿Qué desea pedir? (Platillos y Bebidas):</label>
+                <textarea id="cliente-pedido" rows="4" placeholder="Ej. 2 de carne asada con gallopinto y 1 cacao" required></textarea>
+
+                <label for="cliente-direccion">Dirección de Entrega / Envío:</label>
+                <input type="text" id="cliente-direccion" placeholder="Ej. Del parque 1c al oeste" required>
+
+                <button type="button" onclick="enviarAWhatsApp()">🚀 Enviar Pedido por WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer>
+        <p>&copy; 2026 Fritanga Guadalupe. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
